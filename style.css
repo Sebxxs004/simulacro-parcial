@@ -1,3 +1,65 @@
 .image-starter{
     height: 320px;
 }
+body {
+    background-color: #ffffff;
+    color: #000000;
+}
+#presentation {
+    padding: 16px 0 8px;
+    padding-top: 5%;
+}
+#presentation h1,
+#presentation h3 {
+    margin: 4px 0;
+}
+:root {
+    --color-green: #ffffff;
+    --color-red: #000000;
+    --color-button: #fdffff;
+    --color-black: #000;
+}
+.switch-button {
+    display: inline-block;
+    padding-top: 10px;
+}
+.switch-button .switch-button__checkbox {
+    display: none;
+}
+.switch-button .switch-button__label {
+    background-color: var(--color-red);
+    width: 34px;
+    height: 24px;
+    border-radius: 3rem;
+    display: inline-block;
+    position: relative;
+}
+.switch-button .switch-button__label:before {
+    transition: .2s;
+    display: block;
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background-color: var(--color-button);
+    content: '';
+    border-radius: 50%;
+    box-shadow: inset 0px 0px 0px 1px var(--color-black);
+}
+.switch-button .switch-button__checkbox:checked + .switch-button__label {
+    background-color: var(--color-green);
+}
+.switch-button .switch-button__checkbox:checked + .switch-button__label:before {
+    transform: translateX(10px);
+}
+body:has(.switch-button__checkbox:checked) * {
+    background-color: #1f1b1b;
+    color : #ffffff;
+}
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+.card:hover {
+    box-shadow: #000000 0px 1px 3px 0px, #000000 0px 1px 2px 0px;
+    transition: box-shadow 0.3s ease;
+}
